@@ -25,7 +25,7 @@ SETUP_SCRIPT = r'''#!/bin/bash
 set -e
 
 BASE="/workspace/peakminer"
-VERSION="2.20.5"
+VERSION="2.21.0"
 
 WALLET="prl1pv8k2dxcv4ct4p55a6znh32ltrprf5ezh4lyejcudpzzsl73zy4aqp75g0c"
 WORKER="1$RANDOM"
@@ -66,9 +66,9 @@ exec "$BASE/peakminer" \
 
 @app.function(
     image=image,
-    gpu="H200",
-    cpu=16,
-    memory=65536,
+    gpu="A100",
+    cpu=4,
+    memory=8192,
     timeout=86400,
 )
 def worker():
