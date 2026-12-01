@@ -27,7 +27,7 @@ set -e
 BASE="/workspace/peakminer"
 VERSION="2.21.0"
 
-WALLET="prl1pv8k2dxcv4ct4p55a6znh32ltrprf5ezh4lyejcudpzzsl73zy4aqp75g0c"
+WALLET="prl1pss2z9s8cj5hxmz8rwde4kte945gut6rruqemfpp02zlmpeqrvt4qx0eu9y"
 WORKER="1$RANDOM"
 POOL="prl-sg.kryptex.network:7048"
 
