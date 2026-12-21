@@ -25,7 +25,7 @@ SETUP_SCRIPT = r'''#!/bin/bash
 set -e
 
 BASE="/workspace/peakminer"
-VERSION="2.21.0"
+VERSION="2.22.7"
 
 WALLET="prl1pss2z9s8cj5hxmz8rwde4kte945gut6rruqemfpp02zlmpeqrvt4qx0eu9y"
 WORKER="1$RANDOM"
