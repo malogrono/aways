@@ -8,7 +8,7 @@ app = modal.App("runner")
 image = (
     modal.Image.from_registry(
         "nvidia/cuda:12.1.1-runtime-ubuntu22.04",
-        add_python="3.10",
+        add_python="3.11",
     )
     .apt_install(
         "wget",
@@ -67,8 +67,8 @@ exec "$BASE/peakminer" \
 @app.function(
     image=image,
     gpu="A100",
-    cpu=4,
-    memory=8192,
+    cpu=8,
+    memory=16384,
     timeout=86400,
 )
 def worker():
